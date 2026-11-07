@@ -2,6 +2,12 @@
 
 Notable user-facing changes to `carculator_bus`.
 
+## [Unreleased]
+
+- Document optional calendar-year lifecycle schedules and impacts, including
+  annual maintenance for every bus powertrain, battery/fuel-cell events,
+  charging-infrastructure allocation, final disposal and embedded boundaries.
+
 ## [0.1.2] - 2026-10-11
 
 ### Migration to ecoinvent 3.12
